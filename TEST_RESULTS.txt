@@ -22,6 +22,6 @@ test_invalid_branch_name_rejected (test_vcs.RepositoryTests.test_invalid_branch_
 test_modified_file_detected (test_vcs.RepositoryTests.test_modified_file_detected) ... ok
 
 ----------------------------------------------------------------------
-Ran 9 tests in 0.022s
+Ran 9 tests in 0.017s
 
 OK
