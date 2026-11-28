@@ -1,0 +1,27 @@
+Команда: python -m unittest discover -s tests -v
+Код возврата: 0
+
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
+artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.
+test_added_and_deleted_detected (test_vcs.RepositoryTests.test_added_and_deleted_detected) ... ok
+test_branch_checkout_restores_snapshot (test_vcs.RepositoryTests.test_branch_checkout_restores_snapshot) ... ok
+test_checkout_refuses_uncommitted_changes (test_vcs.RepositoryTests.test_checkout_refuses_uncommitted_changes) ... ok
+test_commit_and_history (test_vcs.RepositoryTests.test_commit_and_history) ... ok
+test_empty_commit_message_rejected (test_vcs.RepositoryTests.test_empty_commit_message_rejected) ... ok
+test_empty_commit_rejected (test_vcs.RepositoryTests.test_empty_commit_rejected) ... ok
+test_initial_branch (test_vcs.RepositoryTests.test_initial_branch) ... ok
+test_invalid_branch_name_rejected (test_vcs.RepositoryTests.test_invalid_branch_name_rejected) ... ok
+test_modified_file_detected (test_vcs.RepositoryTests.test_modified_file_detected) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.022s
+
+OK
